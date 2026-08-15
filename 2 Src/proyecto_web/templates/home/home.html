@@ -1,0 +1,11 @@
+{% extends 'layout/base.html' %}
+
+{% block content %}
+    <h1>Pagina de Inicio</h1>
+
+    <div>
+        <p>Esta es la primer pagina de mi app web </p>
+
+        <a href="{{ url_for('home.about') }}" class="btn btn-success">Acerca de</a>
+    </div>
+{% endblock %}
